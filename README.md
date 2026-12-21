@@ -4,6 +4,10 @@ A single-file browser endless runner built at **GDG DevFest 2026**.
 
 **Play live:** https://mascot-dash-hz26.web.app
 
+## Demo
+
+[▶ Watch Gameplay Demo](https://res.cloudinary.com/dnanaysnp/video/upload/v1797874742/portal-pals-demo_adreob.mp4)
+
 ## Features
 
 - **Shout Mode (Voice Control):** Turn on your microphone (`🎤 SHOUT MODE` or `M`) to jump by shouting, using Web Audio API `AnalyserNode` with adaptive background noise gating.
