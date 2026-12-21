@@ -6,7 +6,9 @@ A single-file browser endless runner built at **GDG DevFest 2026**.
 
 ## Demo
 
-[![Portal Pals Demo](https://res.cloudinary.com/dnanaysnp/video/upload/w_420,fps_8,du_12,f_gif,q_50/v1797874742/portal-pals-demo_adreob.gif)](https://mascot-dash-hz26.web.app)
+<a href="https://mascot-dash-hz26.web.app">
+  <img src="https://res.cloudinary.com/dnanaysnp/video/upload/w_640,fps_8,du_10,f_gif,q_40/v1797874742/portal-pals-demo_adreob.gif" width="100%" alt="Portal Pals Demo">
+</a>
 
 [▶ Watch full HD video](https://res.cloudinary.com/dnanaysnp/video/upload/v1797874742/portal-pals-demo_adreob.mp4)
 
